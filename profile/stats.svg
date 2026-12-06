@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Oncelock&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 72, Total Commits  : 4383, Total PRs: 251, Total Issues: 372, Contributed to (last year): 36</desc>
+        <desc id="descId">Total Stars Earned: 72, Total Commits  : 4381, Total PRs: 251, Total Issues: 372, Contributed to (last year): 36</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 58.77386411764232;
+        stroke-dashoffset: 58.77664915265763;
       }
     }
   
